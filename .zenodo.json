@@ -1,0 +1,27 @@
+{
+  "title": "Konkur Computer 1406 (Set 1277) Weighted Average Calculator — Node.js & Python",
+  "upload_type": "software",
+  "description": "<p>Zero-dependency Node.js and Python implementation of the official 1406 Iranian Master's Computer Engineering (Set 1277) weighted average formula (Language x1, Mathematics x2, Specialty x4), companion to the interactive 1,928-scorecard rank estimator at <a href=\"https://kunkurcomputer.ir/rank-calculator/master-computer-engineering\">kunkurcomputer.ir</a>.</p><ul><li>Live 1406 Rank Estimator: <a href=\"https://kunkurcomputer.ir/rank-calculator/master-computer-engineering\">https://kunkurcomputer.ir/rank-calculator/master-computer-engineering</a></li><li>Master's 1406 Guide: <a href=\"https://kunkurcomputer.ir/guides/master-computer-engineering-1406\">https://kunkurcomputer.ir/guides/master-computer-engineering-1406</a></li><li>17-Year Budget Heatmap: <a href=\"https://kunkurcomputer.ir/budget\">https://kunkurcomputer.ir/budget</a></li></ul>",
+  "creators": [
+    {
+      "name": "Rostami, Mohammad",
+      "affiliation": "Konkur Computer (kunkurcomputer.ir)"
+    }
+  ],
+  "license": "mit",
+  "keywords": [
+    "konkur",
+    "computer engineering",
+    "rank calculator",
+    "iran",
+    "nodejs",
+    "python"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://kunkurcomputer.ir/rank-calculator/master-computer-engineering",
+      "relation": "isSupplementTo",
+      "resource_type": "software"
+    }
+  ]
+}
