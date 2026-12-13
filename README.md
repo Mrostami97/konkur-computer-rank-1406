@@ -2,6 +2,8 @@
 
 [![Interactive Estimator](https://img.shields.io/badge/Live%20Estimator-kunkurcomputer.ir-0b7a6a?style=flat-square)](https://kunkurcomputer.ir/rank-calculator/master-computer-engineering)
 [![Open Dataset](https://img.shields.io/badge/Dataset-1389--1405-2563eb?style=flat-square)](https://github.com/Mrostami97/konkur-computer-1406)
+[![Zenodo DOI](https://img.shields.io/badge/Zenodo%20DOI-25152427-1682d4?style=flat-square)](https://zenodo.org/records/25152427)
+[![Hugging Face Space](https://img.shields.io/badge/Hugging%20Face-Live%20Space-ffd21e?style=flat-square)](https://huggingface.co/spaces/error1997/konkur-computer-1406-calculator)
 
 پیاده‌سازی سبک و بدون وابستگی (JavaScript و Python) برای محاسبهٔ درصد و میانگین وزنی بر اساس ضرایب رسمی جدید کنکور کارشناسی ارشد مهندسی و علم کامپیوتر ۱۴۰۶ (کد ۱۲۷۷):
 

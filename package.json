@@ -1,0 +1,40 @@
+{
+  "name": "konkur-computer-rank-1406",
+  "version": "1.1.0",
+  "description": "Official 1406 Iran Master's Computer Engineering (Set 1277) weighted average (1-2-4) & negative-marking percentage calculator by Konkur Computer (kunkurcomputer.ir).",
+  "type": "module",
+  "main": "./rank1406.mjs",
+  "exports": {
+    ".": "./rank1406.mjs"
+  },
+  "bin": {
+    "konkur-rank-1406": "./rank1406.mjs"
+  },
+  "files": [
+    "rank1406.mjs",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "konkur",
+    "iran",
+    "computer-engineering",
+    "graduate-exam",
+    "rank-calculator",
+    "education",
+    "persian"
+  ],
+  "author": "Mohammad Rostami <https://kunkurcomputer.ir>",
+  "license": "MIT",
+  "homepage": "https://kunkurcomputer.ir/rank-calculator/master-computer-engineering",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Mrostami97/konkur-computer-rank-1406.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Mrostami97/konkur-computer-rank-1406/issues"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

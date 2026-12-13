@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "konkur-computer-rank-1406"
+version = "1.1.0"
+description = "Official 1406 Iran Master's Computer Engineering (Set 1277) 1-2-4 weighted-average & negative-marking calculator by Konkur Computer (kunkurcomputer.ir)."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+authors = [
+  { name = "Mohammad Rostami" }
+]
+keywords = ["konkur", "iran", "computer-engineering", "exam", "education", "persian"]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Intended Audience :: Education",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Topic :: Education",
+]
+
+[project.urls]
+Homepage = "https://kunkurcomputer.ir/rank-calculator/master-computer-engineering"
+Documentation = "https://kunkurcomputer.ir/guides/master-computer-engineering-1406"
+Dataset = "https://kunkurcomputer.ir/budget"
+"Zenodo DOI" = "https://zenodo.org/records/25152427"
+Repository = "https://github.com/Mrostami97/konkur-computer-rank-1406"
+
+[project.scripts]
+konkur-rank-1406 = "konkur_computer_rank_1406:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
