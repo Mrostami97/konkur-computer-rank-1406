@@ -8,7 +8,7 @@
     ".": "./rank1406.mjs"
   },
   "bin": {
-    "konkur-rank-1406": "./rank1406.mjs"
+    "konkur-rank-1406": "rank1406.mjs"
   },
   "files": [
     "rank1406.mjs",
@@ -29,7 +29,7 @@
   "homepage": "https://kunkurcomputer.ir/rank-calculator/master-computer-engineering",
   "repository": {
     "type": "git",
-    "url": "https://github.com/Mrostami97/konkur-computer-rank-1406.git"
+    "url": "git+https://github.com/Mrostami97/konkur-computer-rank-1406.git"
   },
   "bugs": {
     "url": "https://github.com/Mrostami97/konkur-computer-rank-1406/issues"
