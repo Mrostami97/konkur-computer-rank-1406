@@ -13,7 +13,7 @@ https://kunkurcomputer.ir/budget
 from __future__ import annotations
 import sys
 
-__version__ = "1.2.0"
+__version__ = "1.2.1"
 WEIGHTS_1406 = {"language": 1, "math": 2, "specialty": 4}
 PHD_1406_WEIGHTS = {
     "2354": (1, 5, 5),      # Computer Engineering (GMAT removed)
