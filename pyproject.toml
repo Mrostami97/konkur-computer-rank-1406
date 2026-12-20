@@ -4,15 +4,15 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "konkur-computer-rank-1406"
-version = "1.1.0"
-description = "Official 1406 Iran Master's Computer Engineering (Set 1277) 1-2-4 weighted-average & negative-marking calculator by Konkur Computer (kunkurcomputer.ir)."
+version = "1.2.0"
+description = "Official 1406 Iran Master's (Set 1277: 1-2-4) & PhD (Sets 2354/2358/2247: 1-5-5 without GMAT) weighted-average & interview simulator by Konkur Computer (kunkurcomputer.ir)."
 readme = "README.md"
 license = { text = "MIT" }
 requires-python = ">=3.9"
 authors = [
   { name = "Mohammad Rostami" }
 ]
-keywords = ["konkur", "iran", "computer-engineering", "exam", "education", "persian"]
+keywords = ["konkur", "iran", "computer-engineering", "phd", "exam", "education", "persian"]
 classifiers = [
   "Development Status :: 5 - Production/Stable",
   "Intended Audience :: Education",
@@ -24,6 +24,10 @@ classifiers = [
 [project.urls]
 Homepage = "https://kunkurcomputer.ir/rank-calculator/master-computer-engineering"
 Documentation = "https://kunkurcomputer.ir/guides/master-computer-engineering-1406"
+"Scorecards Hub (1,982)" = "https://kunkurcomputer.ir/report-cards"
+"PhD 1406 Hub" = "https://kunkurcomputer.ir/phd"
+"685 Capacities Finder" = "https://kunkurcomputer.ir/programs"
+"120 English Vocab" = "https://kunkurcomputer.ir/english-vocab"
 Dataset = "https://kunkurcomputer.ir/budget"
 "Zenodo DOI" = "https://zenodo.org/records/25152427"
 Repository = "https://github.com/Mrostami97/konkur-computer-rank-1406"

@@ -1,30 +1,38 @@
-# محاسبه‌گر متن‌باز میانگین وزنی کنکور ارشد کامپیوتر ۱۴۰۶ (مجموعهٔ ۱۲۷۷)
+# محاسبه‌گر متن‌باز کنکور ارشد و دکتری کامپیوتر ۱۴۰۶ (مجموعهٔ ۱۲۷۷ و ۲۳۵۴/۲۳۵۸/۲۲۴۷)
 
 [![Interactive Estimator](https://img.shields.io/badge/Live%20Estimator-kunkurcomputer.ir-0b7a6a?style=flat-square)](https://kunkurcomputer.ir/rank-calculator/master-computer-engineering)
-[![Open Dataset](https://img.shields.io/badge/Dataset-1389--1405-2563eb?style=flat-square)](https://github.com/Mrostami97/konkur-computer-1406)
+[![1,982 Scorecards](https://img.shields.io/badge/Scorecards-1982%20Real%20Cards-0284c7?style=flat-square)](https://kunkurcomputer.ir/report-cards)
+[![PhD 1406 Hub](https://img.shields.io/badge/PhD%201406-1--5--5%20No%20GMAT-7c3aed?style=flat-square)](https://kunkurcomputer.ir/phd)
 [![Zenodo DOI](https://img.shields.io/badge/Zenodo%20DOI-25152427-1682d4?style=flat-square)](https://zenodo.org/records/25152427)
-[![Hugging Face Space](https://img.shields.io/badge/Hugging%20Face-Live%20Space-ffd21e?style=flat-square)](https://huggingface.co/spaces/error1997/konkur-computer-1406-calculator)
 
-پیاده‌سازی سبک و بدون وابستگی (JavaScript و Python) برای محاسبهٔ درصد و میانگین وزنی بر اساس ضرایب رسمی جدید کنکور کارشناسی ارشد مهندسی و علم کامپیوتر ۱۴۰۶ (کد ۱۲۷۷):
+پیاده‌سازی سبک و بدون وابستگی (JavaScript و Python) برای محاسبهٔ درصد و میانگین وزنی بر اساس ضرایب رسمی جدید:
+- **کارشناسی ارشد مهندسی و علم کامپیوتر ۱۴۰۶ (کد ۱۲۷۷):** زبان `۱` · ریاضیات `۲` · تخصصی `۴`
+- **دکتری کامپیوتر ۱۴۰۶ (آزمون جمعه ۱۶ بهمن ۱۴۰۵ — حذف استعداد تحصیلی GMAT):** برای کدهای `۲۳۵۴` و `۲۳۵۸` ضرایب `۱-۵-۵`، برای علوم کامپیوتر `۲۲۴۷` ضرایب `۱-۲-۳` و برای بیوانفورماتیک `۱-۴` به همراه شبیه‌ساز مرحلهٔ دوم (`۵۰/۵۰` و `۳۰/۷۰`).
 
-$$\text{Weighted Average}_{1406} = \frac{1 \times \text{زبان} + 2 \times \text{ریاضیات} + 4 \times \text{تخصصی}}{7}$$
+## ابزارها و دیتاست‌های رایگان تحت وب در [kunkurcomputer.ir](https://kunkurcomputer.ir)
 
-برای مقایسهٔ میانگین وزنی و معدل با **۱٬۹۲۸ کارنامهٔ واقعی سال‌های ۱۴۰۰ تا ۱۴۰۵** و مشاهدهٔ شانس قبولی دانشگاه‌ها و گرایش‌ها، از نسخهٔ تعاملی رایگان در وب استفاده کنید:
-- **ابزار آنلاین تخمین رتبه کنکور ارشد کامپیوتر ۱۴۰۶:** [kunkurcomputer.ir/rank-calculator/master-computer-engineering](https://kunkurcomputer.ir/rank-calculator/master-computer-engineering)
-- **راهنمای جامع کنکور ارشد کامپیوتر ۱۴۰۶ (دروس و ضرایب):** [kunkurcomputer.ir/guides/master-computer-engineering-1406](https://kunkurcomputer.ir/guides/master-computer-engineering-1406)
-- **جدول بودجه‌بندی ۱۳۸۹ تا ۱۴۰۵:** [kunkurcomputer.ir/budget](https://kunkurcomputer.ir/budget)
-- **بانک تست فصل‌به‌فصل (۶٬۸۰۰+ سؤال):** [kunkurcomputer.ir/questions/subjects](https://kunkurcomputer.ir/questions/subjects)
+- **تخمین رتبهٔ رایگان ارشد ۱۴۰۶ (با ۱٬۹۸۲ کارنامهٔ واقعی):** [kunkurcomputer.ir/rank-calculator/master-computer-engineering](https://kunkurcomputer.ir/rank-calculator/master-computer-engineering)
+- **بانک ۱٬۹۸۲ کارنامهٔ واقعی (۱۴۰۰ تا ۱۴۰۵) و رتبهٔ قبولی ۲۸ رشته‌محل:** [kunkurcomputer.ir/report-cards](https://kunkurcomputer.ir/report-cards)
+- **هاب جامع دکتری ۱۴۰۶ + محاسبه‌گر ۱-۵-۵ + ۱۷۷ دفترچه PDF:** [kunkurcomputer.ir/phd](https://kunkurcomputer.ir/phd)
+- **جست‌وجوی ۶۸۵ کد رشته‌محل و ۶٬۸۹۰ ظرفیت رسمی:** [kunkurcomputer.ir/programs](https://kunkurcomputer.ir/programs)
+- **بانک ۱۲۰ واژهٔ پرتکرار زبان + فلش‌کارت رایگان:** [kunkurcomputer.ir/english-vocab](https://kunkurcomputer.ir/english-vocab)
+- **جدول بودجه‌بندی ۱۷ ساله (۱۳۸۹ تا ۱۴۰۵):** [kunkurcomputer.ir/budget](https://kunkurcomputer.ir/budget)
+- **بانک ۸٬۱۲۳ تست تشریحی فصل‌به‌فصل:** [kunkurcomputer.ir/questions/subjects](https://kunkurcomputer.ir/questions/subjects)
+- **راهنمای جامع کنکور ارشد کامپیوتر ۱۴۰۶:** [kunkurcomputer.ir/guides/master-computer-engineering-1406](https://kunkurcomputer.ir/guides/master-computer-engineering-1406)
 
-## اجرای سریع
+## نصب و اجرای سریع
 
-### Node.js
 ```bash
-node rank1406.mjs 40 25 55
+pip install konkur-computer-rank-1406
+konkur-rank-1406 40 25 55
 ```
 
-### Python
-```bash
-python rank1406.py 40 25 55
+```python
+from konkur_computer_rank_1406 import weighted_average_1406, phd_weighted_1406, phd_stage2_score
+
+master_avg = weighted_average_1406(40, 25, 55)            # 44.29%
+phd_written = phd_weighted_1406("2354", 40, 55, 65)       # 58.18%
+phd_total = phd_stage2_score(phd_written, 14, 24)         # 67.09 / 100
 ```
 
 ## مجوز

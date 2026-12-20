@@ -1,7 +1,7 @@
 {
   "name": "konkur-computer-rank-1406",
-  "version": "1.1.0",
-  "description": "Official 1406 Iran Master's Computer Engineering (Set 1277) weighted average (1-2-4) & negative-marking percentage calculator by Konkur Computer (kunkurcomputer.ir).",
+  "version": "1.2.0",
+  "description": "Official 1406 Iran Master's (Set 1277: 1-2-4) & PhD (Sets 2354/2358/2247: 1-5-5 without GMAT) score & interview simulator by Konkur Computer (kunkurcomputer.ir).",
   "type": "module",
   "main": "./rank1406.mjs",
   "exports": {
@@ -20,6 +20,7 @@
     "iran",
     "computer-engineering",
     "graduate-exam",
+    "phd",
     "rank-calculator",
     "education",
     "persian"
