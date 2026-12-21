@@ -16,8 +16,21 @@ from __future__ import annotations
 import math
 import sys
 
-__version__ = "1.3.0"
+__version__ = "1.4.0"
 WEIGHTS_1406 = {"language": 1, "math": 2, "specialty": 4}
+STUDY_BASE_WEIGHTS_1277 = {
+    "data-structures-algorithms": 18,
+    "operating-systems": 13,
+    "computer-architecture": 11,
+    "artificial-intelligence": 11,
+    "digital-logic": 10,
+    "automata": 9,
+    "programming-fundamentals": 9,
+    "english": 8,
+    "discrete-math": 7,
+    "statistics": 6,
+    "linear-algebra": 6,
+}
 PHD_1406_WEIGHTS = {
     "2354": (1, 5, 5),      # Computer Engineering (GMAT removed)
     "2358": (1, 5, 5),      # Information Technology (GMAT removed)
@@ -114,6 +127,21 @@ def plan_exam_pacing(
     return plan
 
 
+def allocate_study_hours_1406(
+    weekly_hours: float = 30.0,
+    levels: dict[str, str] | None = None,
+) -> dict[str, float]:
+    """Allocate weekly study hours across all 11 Master's 1406 (Set 1277) subjects.
+
+    Interactive planner & live countdown: https://kunkurcomputer.ir/study-planner
+    """
+    mults = {"zero": 1.32, "mid": 1.0, "strong": 0.62, "skip": 0.0}
+    lv = levels or {}
+    scores = {s: w * mults.get(lv.get(s, "mid"), 1.0) for s, w in STUDY_BASE_WEIGHTS_1277.items()}
+    total = sum(scores.values()) or 1.0
+    return {s: round((weekly_hours * sc / total) * 2) / 2 for s, sc in scores.items()}
+
+
 def main(argv: list[str] | None = None) -> int:
     args = sys.argv[1:] if argv is None else argv
     if len(args) != 3:
@@ -136,6 +164,8 @@ __all__ = [
     "percent_from_counts",
     "reverse_net_target",
     "plan_exam_pacing",
+    "STUDY_BASE_WEIGHTS_1277",
+    "allocate_study_hours_1406",
     "main",
     "__version__",
 ]

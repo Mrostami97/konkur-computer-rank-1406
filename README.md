@@ -1,17 +1,19 @@
 # محاسبه‌گر متن‌باز کنکور ارشد و دکتری کامپیوتر ۱۴۰۶ (مجموعهٔ ۱۲۷۷ و ۲۳۵۴/۲۳۵۸/۲۲۴۷)
 
-[![Interactive Estimator](https://img.shields.io/badge/Live%20Estimator-kunkurcomputer.ir-0b7a6a?style=flat-square)](https://kunkurcomputer.ir/rank-calculator/master-computer-engineering)
-[![Percent & Pacing](https://img.shields.io/badge/Percent%20%26%20Pacing-1406%20Tool-059669?style=flat-square)](https://kunkurcomputer.ir/percent-calculator)
-[![1,982 Scorecards](https://img.shields.io/badge/Scorecards-1982%20Real%20Cards-0284c7?style=flat-square)](https://kunkurcomputer.ir/report-cards)
+[![Master's CS Konkur 1406](https://img.shields.io/badge/Konkur%20Arshad%201406-kunkurcomputer.ir-0b7a6a?style=flat-square)](https://kunkurcomputer.ir/)
+[![Study Planner 1406](https://img.shields.io/badge/Study%20Planner-1406%20Countdown-059669?style=flat-square)](https://kunkurcomputer.ir/study-planner)
+[![Percent & Pacing](https://img.shields.io/badge/Percent%20%26%20Pacing-1406%20Tool-0284c7?style=flat-square)](https://kunkurcomputer.ir/percent-calculator)
 [![PhD 1406 Hub](https://img.shields.io/badge/PhD%201406-1--5--5%20No%20GMAT-7c3aed?style=flat-square)](https://kunkurcomputer.ir/phd)
 [![Zenodo DOI](https://img.shields.io/badge/Zenodo%20DOI-25452041-1682d4?style=flat-square)](https://zenodo.org/records/25452041)
 
-پیاده‌سازی سبک و بدون وابستگی (JavaScript و Python) برای محاسبهٔ درصد و میانگین وزنی بر اساس ضرایب رسمی جدید:
+پیاده‌سازی سبک و بدون وابستگی (JavaScript و Python) برای [**کنکور ارشد کامپیوتر ۱۴۰۶**](https://kunkurcomputer.ir/) و دکتری کامپیوتر ۱۴۰۶ — محاسبهٔ درصد نمرهٔ منفی، میانگین وزنی، زمان‌بندی جلسه و تقسیم ساعت مطالعهٔ هفتگی:
 - **کارشناسی ارشد مهندسی و علم کامپیوتر ۱۴۰۶ (کد ۱۲۷۷):** زبان `۱` · ریاضیات `۲` · تخصصی `۴`
 - **دکتری کامپیوتر ۱۴۰۶ (آزمون جمعه ۱۶ بهمن ۱۴۰۵ — حذف استعداد تحصیلی GMAT):** برای کدهای `۲۳۵۴` و `۲۳۵۸` ضرایب `۱-۵-۵`، برای علوم کامپیوتر `۲۲۴۷` ضرایب `۱-۲-۳` و برای بیوانفورماتیک `۱-۴` به همراه شبیه‌ساز مرحلهٔ دوم (`۵۰/۵۰` و `۳۰/۷۰`).
 
-## ابزارها و دیتاست‌های رایگان تحت وب در [kunkurcomputer.ir](https://kunkurcomputer.ir)
+## ابزارها و دیتاست‌های رایگان در [مرجع کنکور ارشد کامپیوتر ۱۴۰۶ (kunkurcomputer.ir)](https://kunkurcomputer.ir/)
 
+- **مرجع جامع کنکور ارشد کامپیوتر ۱۴۰۶ (۱۲ ابزار رایگان و جدول ضرایب ۱-۲-۴):** [kunkurcomputer.ir](https://kunkurcomputer.ir/)
+- **برنامه‌ریز هوشمند مطالعه و روزشمار کنکور ارشد و دکتری ۱۴۰۶ (خروجی PDF):** [kunkurcomputer.ir/study-planner](https://kunkurcomputer.ir/study-planner)
 - **تخمین رتبهٔ رایگان ارشد ۱۴۰۶ (با ۱٬۹۸۲ کارنامهٔ واقعی):** [kunkurcomputer.ir/rank-calculator/master-computer-engineering](https://kunkurcomputer.ir/rank-calculator/master-computer-engineering)
 - **ماشین‌حساب درصد نمرهٔ منفی (۱/۳)، هدف‌گذاری تست خالص و زمان‌بندی جلسه:** [kunkurcomputer.ir/percent-calculator](https://kunkurcomputer.ir/percent-calculator)
 - **بانک ۱٬۹۸۲ کارنامهٔ واقعی (۱۴۰۰ تا ۱۴۰۵) و رتبهٔ قبولی ۲۸ رشته‌محل:** [kunkurcomputer.ir/report-cards](https://kunkurcomputer.ir/report-cards)
@@ -20,7 +22,7 @@
 - **بانک ۱۲۰ واژهٔ پرتکرار زبان + فلش‌کارت رایگان:** [kunkurcomputer.ir/english-vocab](https://kunkurcomputer.ir/english-vocab)
 - **جدول بودجه‌بندی ۱۷ ساله (۱۳۸۹ تا ۱۴۰۵):** [kunkurcomputer.ir/budget](https://kunkurcomputer.ir/budget)
 - **بانک ۸٬۱۲۳ تست تشریحی فصل‌به‌فصل:** [kunkurcomputer.ir/questions/subjects](https://kunkurcomputer.ir/questions/subjects)
-- **راهنمای جامع کنکور ارشد کامپیوتر ۱۴۰۶:** [kunkurcomputer.ir/guides/master-computer-engineering-1406](https://kunkurcomputer.ir/guides/master-computer-engineering-1406)
+- **راهنمای تخصصی مجموعهٔ ۱۲۷۷ ارشد کامپیوتر ۱۴۰۶:** [kunkurcomputer.ir/guides/master-computer-engineering-1406](https://kunkurcomputer.ir/guides/master-computer-engineering-1406)
 
 ## نصب و اجرای سریع
 
