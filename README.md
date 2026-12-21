@@ -1,9 +1,10 @@
 # محاسبه‌گر متن‌باز کنکور ارشد و دکتری کامپیوتر ۱۴۰۶ (مجموعهٔ ۱۲۷۷ و ۲۳۵۴/۲۳۵۸/۲۲۴۷)
 
 [![Interactive Estimator](https://img.shields.io/badge/Live%20Estimator-kunkurcomputer.ir-0b7a6a?style=flat-square)](https://kunkurcomputer.ir/rank-calculator/master-computer-engineering)
+[![Percent & Pacing](https://img.shields.io/badge/Percent%20%26%20Pacing-1406%20Tool-059669?style=flat-square)](https://kunkurcomputer.ir/percent-calculator)
 [![1,982 Scorecards](https://img.shields.io/badge/Scorecards-1982%20Real%20Cards-0284c7?style=flat-square)](https://kunkurcomputer.ir/report-cards)
 [![PhD 1406 Hub](https://img.shields.io/badge/PhD%201406-1--5--5%20No%20GMAT-7c3aed?style=flat-square)](https://kunkurcomputer.ir/phd)
-[![Zenodo DOI](https://img.shields.io/badge/Zenodo%20DOI-25152427-1682d4?style=flat-square)](https://zenodo.org/records/25152427)
+[![Zenodo DOI](https://img.shields.io/badge/Zenodo%20DOI-25452041-1682d4?style=flat-square)](https://zenodo.org/records/25452041)
 
 پیاده‌سازی سبک و بدون وابستگی (JavaScript و Python) برای محاسبهٔ درصد و میانگین وزنی بر اساس ضرایب رسمی جدید:
 - **کارشناسی ارشد مهندسی و علم کامپیوتر ۱۴۰۶ (کد ۱۲۷۷):** زبان `۱` · ریاضیات `۲` · تخصصی `۴`
@@ -12,6 +13,7 @@
 ## ابزارها و دیتاست‌های رایگان تحت وب در [kunkurcomputer.ir](https://kunkurcomputer.ir)
 
 - **تخمین رتبهٔ رایگان ارشد ۱۴۰۶ (با ۱٬۹۸۲ کارنامهٔ واقعی):** [kunkurcomputer.ir/rank-calculator/master-computer-engineering](https://kunkurcomputer.ir/rank-calculator/master-computer-engineering)
+- **ماشین‌حساب درصد نمرهٔ منفی (۱/۳)، هدف‌گذاری تست خالص و زمان‌بندی جلسه:** [kunkurcomputer.ir/percent-calculator](https://kunkurcomputer.ir/percent-calculator)
 - **بانک ۱٬۹۸۲ کارنامهٔ واقعی (۱۴۰۰ تا ۱۴۰۵) و رتبهٔ قبولی ۲۸ رشته‌محل:** [kunkurcomputer.ir/report-cards](https://kunkurcomputer.ir/report-cards)
 - **هاب جامع دکتری ۱۴۰۶ + محاسبه‌گر ۱-۵-۵ + ۱۷۷ دفترچه PDF:** [kunkurcomputer.ir/phd](https://kunkurcomputer.ir/phd)
 - **جست‌وجوی ۶۸۵ کد رشته‌محل و ۶٬۸۹۰ ظرفیت رسمی:** [kunkurcomputer.ir/programs](https://kunkurcomputer.ir/programs)
@@ -28,11 +30,19 @@ konkur-rank-1406 40 25 55
 ```
 
 ```python
-from konkur_computer_rank_1406 import weighted_average_1406, phd_weighted_1406, phd_stage2_score
+from konkur_computer_rank_1406 import (
+    weighted_average_1406,
+    phd_weighted_1406,
+    phd_stage2_score,
+    reverse_net_target,
+    plan_exam_pacing,
+)
 
 master_avg = weighted_average_1406(40, 25, 55)            # 44.29%
 phd_written = phd_weighted_1406("2354", 40, 55, 65)       # 58.18%
 phd_total = phd_stage2_score(phd_written, 14, 24)         # 67.09 / 100
+target = reverse_net_target(50, total=75, expected_error_rate=0.15)
+pacing = plan_exam_pacing(exam_minutes=210, buffer_minutes=15)
 ```
 
 ## مجوز

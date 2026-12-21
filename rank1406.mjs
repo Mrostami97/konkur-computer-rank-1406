@@ -41,6 +41,23 @@ export function percentFromCounts(correct, wrong, total) {
   return Math.round((((3 * correct - wrong) / (3 * total)) * 100) * 100) / 100;
 }
 
+/**
+ * Compute required net correct answers & (right, wrong, blank) combination for a target %.
+ * Interactive tool: https://kunkurcomputer.ir/percent-calculator
+ */
+export function reverseNetTarget({ targetPct, total, expectedErrorRate = 0.15 }) {
+  if (!Number.isFinite(total) || total <= 0) throw new RangeError("total must be > 0");
+  const neededNet = (targetPct / 100) * total;
+  const denom = 1 - (4 * expectedErrorRate) / 3;
+  if (denom <= 0) return { feasible: false, neededNet: Math.round(neededNet * 100) / 100, total };
+  const minAttempted = Math.ceil(neededNet / denom);
+  if (minAttempted > total) return { feasible: false, neededNet: Math.round(neededNet * 100) / 100, total };
+  const wrong = Math.round(minAttempted * expectedErrorRate);
+  const right = Math.min(total, Math.ceil(neededNet + wrong / 3));
+  const blank = Math.max(0, total - right - wrong);
+  return { feasible: true, neededNet: Math.round(neededNet * 100) / 100, right, wrong, blank, resultingPct: percentFromCounts(right, wrong, total) };
+}
+
 if (import.meta.url === `file://${process.argv[1]}` || process.argv[1]?.endsWith("rank1406.mjs")) {
   const [l, m, s] = process.argv.slice(2).map(Number);
   if ([l, m, s].every(Number.isFinite)) {

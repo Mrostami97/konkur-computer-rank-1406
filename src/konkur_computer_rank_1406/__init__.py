@@ -1,7 +1,9 @@
-"""Official 1406 Iran Master's (Set 1277) & PhD (Sets 2354/2358/2247) score helper.
+"""Official 1406 Iran Master's (Set 1277) & PhD (Sets 2354/2358/2247) score & pacing helper.
 
 Interactive Master's 1406 rank estimator (1,982 real scorecards):
 https://kunkurcomputer.ir/rank-calculator/master-computer-engineering
+Negative-marking percent, reverse net-target & exam-day pacing tool:
+https://kunkurcomputer.ir/percent-calculator
 1,982 verified scorecards hub (1400-1405):
 https://kunkurcomputer.ir/report-cards
 PhD 1406 hub (16 Bahman 1405, GMAT removed, 1-5-5 weights + 177 PDFs):
@@ -11,9 +13,10 @@ https://kunkurcomputer.ir/budget
 """
 
 from __future__ import annotations
+import math
 import sys
 
-__version__ = "1.2.1"
+__version__ = "1.3.0"
 WEIGHTS_1406 = {"language": 1, "math": 2, "specialty": 4}
 PHD_1406_WEIGHTS = {
     "2354": (1, 5, 5),      # Computer Engineering (GMAT removed)
@@ -23,20 +26,20 @@ PHD_1406_WEIGHTS = {
 }
 
 
-def weighted_average_1406(language: float, math: float, specialty: float) -> float:
+def weighted_average_1406(language: float, math_pct: float, specialty: float) -> float:
     """Compute official Master's Set 1277 (1406) weighted average: (1*L + 2*M + 4*S) / 7."""
-    for v in (language, math, specialty):
+    for v in (language, math_pct, specialty):
         if v < -33.34 or v > 100:
             raise ValueError("Percentages must be between -33.33 and 100.")
-    return round((language * 1 + math * 2 + specialty * 4) / 7, 2)
+    return round((language * 1 + math_pct * 2 + specialty * 4) / 7, 2)
 
 
-def phd_weighted_1406(set_key: str, english: float, math: float, specialized: float) -> float:
+def phd_weighted_1406(set_key: str, english: float, math_pct: float, specialized: float) -> float:
     """Compute official PhD 1406 written weighted score (GMAT removed per regphd1406.pdf)."""
     if set_key not in PHD_1406_WEIGHTS:
         raise ValueError(f"Unknown PhD 1406 set: {set_key}")
     w_e, w_m, w_s = PHD_1406_WEIGHTS[set_key]
-    return round((english * w_e + math * w_m + specialized * w_s) / (w_e + w_m + w_s), 2)
+    return round((english * w_e + math_pct * w_m + specialized * w_s) / (w_e + w_m + w_s), 2)
 
 
 def phd_stage2_score(written_100: float, cv_gpa_20: float, interview_30: float, research_track: bool = False) -> float:
@@ -48,10 +51,67 @@ def phd_stage2_score(written_100: float, cv_gpa_20: float, interview_30: float, 
 
 
 def percent_from_counts(correct: int, wrong: int, total: int) -> float:
-    """Compute negative-marking percentage ((3*C - W) / (3*T)) * 100."""
+    """Compute Sanjesh 1/3 negative-marking percentage: ((3*C - W) / (3*T)) * 100."""
     if total <= 0:
         raise ValueError("total must be > 0")
     return round(((3 * correct - wrong) / (3 * total)) * 100, 2)
+
+
+def reverse_net_target(target_pct: float, total: int, expected_error_rate: float = 0.15) -> dict[str, float | int | bool]:
+    """Compute required net correct answers & (right, wrong, blank) combination for a target percentage.
+
+    Online interactive version: https://kunkurcomputer.ir/percent-calculator
+    """
+    if total <= 0:
+        raise ValueError("total must be > 0")
+    if not (0 <= expected_error_rate < 0.75):
+        raise ValueError("expected_error_rate must be in [0, 0.75)")
+    needed_net = (target_pct / 100.0) * total
+    denom = 1.0 - (4.0 * expected_error_rate) / 3.0
+    min_attempted = math.ceil(needed_net / denom)
+    feasible = min_attempted <= total
+    if not feasible:
+        return {"feasible": False, "needed_net": round(needed_net, 2), "total": total}
+    est_wrong = round(min_attempted * expected_error_rate)
+    est_right = min(total, math.ceil(needed_net + est_wrong / 3.0))
+    est_blank = max(0, total - est_right - est_wrong)
+    return {
+        "feasible": True,
+        "needed_net": round(needed_net, 2),
+        "right": est_right,
+        "wrong": est_wrong,
+        "blank": est_blank,
+        "resulting_pct": percent_from_counts(est_right, est_wrong, total),
+    }
+
+
+def plan_exam_pacing(
+    exam_minutes: int = 210,
+    buffer_minutes: int = 15,
+    sections: tuple[tuple[str, int, float], ...] = (
+        ("language", 25, 0.85),
+        ("math", 30, 1.15),
+        ("specialty", 75, 1.0),
+    ),
+) -> list[dict[str, str | int]]:
+    """Allocate minute-by-minute exam-day pacing & checkpoints across 1406 bundles."""
+    usable = max(30, exam_minutes - max(0, buffer_minutes))
+    total_units = sum(count * mult for _, count, mult in sections)
+    elapsed = 0
+    plan: list[dict[str, str | int]] = []
+    for name, count, mult in sections:
+        mins = round(((count * mult) / total_units) * usable)
+        sec_per_q = round((mins * 60) / max(1, count))
+        plan.append({
+            "section": name,
+            "questions": count,
+            "minutes": mins,
+            "seconds_per_question": sec_per_q,
+            "start_min": elapsed,
+            "end_min": elapsed + mins,
+        })
+        elapsed += mins
+    return plan
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -59,6 +119,7 @@ def main(argv: list[str] | None = None) -> int:
     if len(args) != 3:
         print("Usage: konkur-rank-1406 <language_pct> <math_pct> <specialty_pct>")
         print("Full 1,982-scorecard rank estimator: https://kunkurcomputer.ir/rank-calculator/master-computer-engineering")
+        print("Negative-marking percent & pacing tool: https://kunkurcomputer.ir/percent-calculator")
         return 0
     l, m, s = map(float, args)
     print(f"Weighted Average (Set 1277 - 1406): {weighted_average_1406(l, m, s)}%")
@@ -73,6 +134,8 @@ __all__ = [
     "phd_weighted_1406",
     "phd_stage2_score",
     "percent_from_counts",
+    "reverse_net_target",
+    "plan_exam_pacing",
     "main",
     "__version__",
 ]
