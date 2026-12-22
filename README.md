@@ -12,7 +12,10 @@
 
 ## ابزارها و دیتاست‌های رایگان در [مرجع کنکور ارشد کامپیوتر ۱۴۰۶ (kunkurcomputer.ir)](https://kunkurcomputer.ir/)
 
-- **مرجع جامع کنکور ارشد کامپیوتر ۱۴۰۶ (۱۲ ابزار رایگان و جدول ضرایب ۱-۲-۴):** [kunkurcomputer.ir](https://kunkurcomputer.ir/)
+- **مرجع جامع کنکور ارشد کامپیوتر ۱۴۰۶ (۱۳ ابزار رایگان و جدول ضرایب ۱-۲-۴):** [kunkurcomputer.ir](https://kunkurcomputer.ir/)
+- **محاسبه‌گر اثر ۲۰٪ معدل، جبران با تست و تراز تقریبی ۱-۲-۴:** [kunkurcomputer.ir/gpa-calculator](https://kunkurcomputer.ir/gpa-calculator)
+- **پوستر چاپی A4 نقشهٔ کنکور ارشد کامپیوتر ۱۴۰۶ (PDF):** [kunkurcomputer.ir/poster-1406](https://kunkurcomputer.ir/poster-1406)
+- **راهنمای دانشگاه‌های ارشد کامپیوتر و مقایسهٔ رتبهٔ قبولی:** [kunkurcomputer.ir/universities](https://kunkurcomputer.ir/universities)
 - **برنامه‌ریز هوشمند مطالعه و روزشمار کنکور ارشد و دکتری ۱۴۰۶ (خروجی PDF):** [kunkurcomputer.ir/study-planner](https://kunkurcomputer.ir/study-planner)
 - **تخمین رتبهٔ رایگان ارشد ۱۴۰۶ (با ۱٬۹۸۲ کارنامهٔ واقعی):** [kunkurcomputer.ir/rank-calculator/master-computer-engineering](https://kunkurcomputer.ir/rank-calculator/master-computer-engineering)
 - **ماشین‌حساب درصد نمرهٔ منفی (۱/۳)، هدف‌گذاری تست خالص و زمان‌بندی جلسه:** [kunkurcomputer.ir/percent-calculator](https://kunkurcomputer.ir/percent-calculator)
