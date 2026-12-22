@@ -16,7 +16,7 @@ from __future__ import annotations
 import math
 import sys
 
-__version__ = "1.4.0"
+__version__ = "1.5.0"
 WEIGHTS_1406 = {"language": 1, "math": 2, "specialty": 4}
 STUDY_BASE_WEIGHTS_1277 = {
     "data-structures-algorithms": 18,
@@ -142,6 +142,47 @@ def allocate_study_hours_1406(
     return {s: round((weekly_hours * sc / total) * 2) / 2 for s, sc in scores.items()}
 
 
+def simulate_gpa_impact(
+    raw_gpa: float,
+    exam_weighted_pct: float,
+    major_kind: str = "cs",
+    uni_tier: str = "tier2",
+    peer_gpa: float = 16.5,
+) -> dict[str, float | int]:
+    """Estimate 20% aligned GPA impact & specialty net questions needed to offset a gap.
+
+    Interactive web simulator: https://kunkurcomputer.ir/gpa-calculator
+    """
+    major_factors = {"cs": 1.0, "related": 0.94, "noncs": 0.88}
+    uni_factors = {"tier1": 1.03, "tier2": 1.0, "azad": 0.95}
+    eff_gpa = min(20.0, max(10.0, raw_gpa * major_factors.get(major_kind, 1.0) * uni_factors.get(uni_tier, 1.0)))
+    gpa_pct = ((eff_gpa - 10.0) / 10.0) * 100.0
+    peer_gpa_pct = ((peer_gpa - 10.0) / 10.0) * 100.0
+    needed_delta = ((peer_gpa_pct - gpa_pct) * 0.2) / 0.8
+    per_spec_q = (100.0 / 75.0) * (4.0 / 7.0)
+    spec_offset = math.ceil(needed_delta / per_spec_q) if needed_delta > 0 else 0
+    return {
+        "effective_gpa": round(eff_gpa, 2),
+        "gpa_pct": round(gpa_pct, 2),
+        "composite_score": round(exam_weighted_pct * 0.8 + gpa_pct * 0.2, 2),
+        "needed_exam_pct_delta": round(needed_delta, 2),
+        "specialty_net_questions_offset": spec_offset,
+    }
+
+
+def estimate_taraz_124(language: float, math_pct: float, specialty: float) -> dict[str, float | int]:
+    """Approximate 1-2-4 Z-score Taraz (mean=5000, sd=1000) for Set 1277 benchmarking.
+
+    Interactive 3-tab simulator: https://kunkurcomputer.ir/gpa-calculator
+    """
+    benchmarks = ((language, 1, 9.0, 18.0), (math_pct, 2, 12.0, 17.0), (specialty, 4, 16.0, 19.0))
+    taraz_sum = sum(round(5000 + ((pct - mean) / sd) * 1000) * w for pct, w, mean, sd in benchmarks)
+    return {
+        "weighted_pct": weighted_average_1406(language, math_pct, specialty),
+        "weighted_approx_taraz": round(taraz_sum / 7.0),
+    }
+
+
 def main(argv: list[str] | None = None) -> int:
     args = sys.argv[1:] if argv is None else argv
     if len(args) != 3:
@@ -166,6 +207,8 @@ __all__ = [
     "plan_exam_pacing",
     "STUDY_BASE_WEIGHTS_1277",
     "allocate_study_hours_1406",
+    "simulate_gpa_impact",
+    "estimate_taraz_124",
     "main",
     "__version__",
 ]
