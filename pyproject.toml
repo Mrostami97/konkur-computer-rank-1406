@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "konkur-computer-rank-1406"
-version = "1.5.0"
-description = "Official 1406 Iran Master's (Set 1277: 1-2-4) & PhD (Sets 2354/2358/2247: 1-5-5 without GMAT) weighted-average, 20% GPA offset, Taraz, pacing & study-planner helper by Konkur Computer (kunkurcomputer.ir)."
+version = "1.6.0"
+description = "Official 1406 Iran Master's (Set 1277: 1-2-4) & PhD (Sets 2354/2358/2247: 1-5-5 without GMAT) weighted-average, 20% GPA offset, Taraz, selection simulator & study-planner helper by Konkur Computer (kunkurcomputer.ir)."
 readme = "README.md"
 license = { text = "MIT" }
 requires-python = ">=3.9"
@@ -24,6 +24,7 @@ classifiers = [
 [project.urls]
 Homepage = "https://kunkurcomputer.ir/"
 "Rank Estimator 1406" = "https://kunkurcomputer.ir/rank-calculator/master-computer-engineering"
+"Selection Simulator 1406" = "https://kunkurcomputer.ir/selection-simulator"
 "Study Planner 1406" = "https://kunkurcomputer.ir/study-planner"
 "GPA & Taraz Simulator" = "https://kunkurcomputer.ir/gpa-calculator"
 "Printable A4 1406 Poster" = "https://kunkurcomputer.ir/poster-1406"
@@ -31,6 +32,7 @@ Homepage = "https://kunkurcomputer.ir/"
 "Percent & Pacing Tool" = "https://kunkurcomputer.ir/percent-calculator"
 "Scorecards Hub" = "https://kunkurcomputer.ir/report-cards"
 "PhD 1406 Hub" = "https://kunkurcomputer.ir/phd"
+"PhD 45-Day Sprint" = "https://kunkurcomputer.ir/guides/phd-computer-last-45-days-sprint-bahman-1405"
 "685 Capacities Finder" = "https://kunkurcomputer.ir/programs"
 "120 English Vocab" = "https://kunkurcomputer.ir/english-vocab"
 Dataset = "https://kunkurcomputer.ir/budget"

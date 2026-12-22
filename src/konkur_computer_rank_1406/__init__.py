@@ -16,7 +16,7 @@ from __future__ import annotations
 import math
 import sys
 
-__version__ = "1.5.0"
+__version__ = "1.6.0"
 WEIGHTS_1406 = {"language": 1, "math": 2, "specialty": 4}
 STUDY_BASE_WEIGHTS_1277 = {
     "data-structures-algorithms": 18,
@@ -183,6 +183,46 @@ def estimate_taraz_124(language: float, math_pct: float, specialty: float) -> di
     }
 
 
+SELECTION_BENCHMARKS_1277: tuple[dict[str, str | int], ...] = (
+    {"university": "Sharif", "program": "AI", "period": "Daily", "p25": 8, "median": 15, "p75": 24, "max_seen": 34},
+    {"university": "Sharif", "program": "Software", "period": "Daily", "p25": 33, "median": 41, "p75": 60, "max_seen": 79},
+    {"university": "Tehran", "program": "AI", "period": "Daily", "p25": 30, "median": 42, "p75": 46, "max_seen": 62},
+    {"university": "Sharif", "program": "Secure Computing", "period": "Daily", "p25": 50, "median": 74, "p75": 106, "max_seen": 130},
+    {"university": "Tehran", "program": "Software", "period": "Daily", "p25": 67, "median": 96, "p75": 106, "max_seen": 138},
+    {"university": "Amirkabir", "program": "AI", "period": "Daily", "p25": 78, "median": 96, "p75": 113, "max_seen": 140},
+    {"university": "Sharif", "program": "Architecture", "period": "Daily", "p25": 99, "median": 119, "p75": 147, "max_seen": 185},
+    {"university": "Amirkabir", "program": "Software", "period": "Daily", "p25": 131, "median": 138, "p75": 172, "max_seen": 215},
+    {"university": "Tehran", "program": "Algorithms", "period": "Daily", "p25": 166, "median": 184, "p75": 224, "max_seen": 275},
+    {"university": "IUST", "program": "AI / Software", "period": "Daily", "p25": 160, "median": 235, "p75": 320, "max_seen": 410},
+    {"university": "Beheshti", "program": "AI / Software", "period": "Daily", "p25": 190, "median": 270, "p75": 365, "max_seen": 460},
+    {"university": "Ferdowsi / IUT", "program": "AI / Software", "period": "Daily", "p25": 320, "median": 460, "p75": 650, "max_seen": 820},
+    {"university": "Shiraz / Tabriz", "program": "AI / Software", "period": "Daily", "p25": 420, "median": 560, "p75": 760, "max_seen": 950},
+    {"university": "Azad SRBIAU", "program": "AI / Software", "period": "Azad", "p25": 700, "median": 1100, "p75": 1800, "max_seen": 2900},
+)
+
+
+def classify_selection_options(rank: int) -> dict[str, list[dict[str, str | int]]]:
+    """Bucket Set 1277 university tracks into Safe, Target, and Reach for a free-quota rank.
+
+    Full 40-track zero-login web simulator: https://kunkurcomputer.ir/selection-simulator
+    """
+    if rank <= 0:
+        raise ValueError("rank must be a positive integer.")
+    buckets: dict[str, list[dict[str, str | int]]] = {"safe": [], "target": [], "reach": []}
+    for row in SELECTION_BENCHMARKS_1277:
+        p25 = int(row["p25"])
+        med = int(row["median"])
+        p75 = int(row["p75"])
+        max_seen = int(row["max_seen"])
+        if rank <= p25 or rank <= round(med * 0.85):
+            buckets["safe"].append(row)
+        elif rank <= p75:
+            buckets["target"].append(row)
+        elif rank <= max_seen:
+            buckets["reach"].append(row)
+    return buckets
+
+
 def main(argv: list[str] | None = None) -> int:
     args = sys.argv[1:] if argv is None else argv
     if len(args) != 3:
@@ -209,6 +249,8 @@ __all__ = [
     "allocate_study_hours_1406",
     "simulate_gpa_impact",
     "estimate_taraz_124",
+    "SELECTION_BENCHMARKS_1277",
+    "classify_selection_options",
     "main",
     "__version__",
 ]

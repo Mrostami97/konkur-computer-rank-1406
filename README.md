@@ -12,7 +12,9 @@
 
 ## ابزارها و دیتاست‌های رایگان در [مرجع کنکور ارشد کامپیوتر ۱۴۰۶ (kunkurcomputer.ir)](https://kunkurcomputer.ir/)
 
-- **مرجع جامع کنکور ارشد کامپیوتر ۱۴۰۶ (۱۳ ابزار رایگان و جدول ضرایب ۱-۲-۴):** [kunkurcomputer.ir](https://kunkurcomputer.ir/)
+- **مرجع جامع کنکور ارشد کامپیوتر ۱۴۰۶ (۱۴ ابزار رایگان و جدول ضرایب ۱-۲-۴):** [kunkurcomputer.ir](https://kunkurcomputer.ir/)
+- **شبیه‌ساز انتخاب رشته ارشد کامپیوتر ۱۴۰۶ (خوش‌بینانه، منطقی، مطمئن):** [kunkurcomputer.ir/selection-simulator](https://kunkurcomputer.ir/selection-simulator)
+- **برنامهٔ ۴۵ روز طلایی کنکور دکتری ۱۴۰۶ (تا ۱۶ بهمن ۱۴۰۵):** [kunkurcomputer.ir/guides/phd-computer-last-45-days-sprint-bahman-1405](https://kunkurcomputer.ir/guides/phd-computer-last-45-days-sprint-bahman-1405)
 - **محاسبه‌گر اثر ۲۰٪ معدل، جبران با تست و تراز تقریبی ۱-۲-۴:** [kunkurcomputer.ir/gpa-calculator](https://kunkurcomputer.ir/gpa-calculator)
 - **پوستر چاپی A4 نقشهٔ کنکور ارشد کامپیوتر ۱۴۰۶ (PDF):** [kunkurcomputer.ir/poster-1406](https://kunkurcomputer.ir/poster-1406)
 - **راهنمای دانشگاه‌های ارشد کامپیوتر و مقایسهٔ رتبهٔ قبولی:** [kunkurcomputer.ir/universities](https://kunkurcomputer.ir/universities)
