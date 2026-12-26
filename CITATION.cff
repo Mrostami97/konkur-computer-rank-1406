@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use the Konkur Computer Engineering 1406 Rank Estimator formula (calibrated on 1,982 scorecards), please cite it as below."
+title: "Konkur Computer Engineering 1406 Rank & Weighted Percentage Formula (Set 1277, 1-2-4 Weights)"
+type: software
+authors:
+  - family-names: "Rostami"
+    given-names: "Mohammad"
+    affiliation: "Konkur Computer (kunkurcomputer.ir)"
+version: "1.7.1"
+doi: "10.5281/zenodo.25152427"
+date-released: "2026-12-26"
+license: "MIT"
+url: "https://kunkurcomputer.ir/rank-calculator/master-computer-engineering"
+repository-code: "https://github.com/Mrostami97/konkur-computer-rank-1406"
+keywords:
+  - konkur
+  - computer-engineering
+  - rank-calculator
+  - iran
+  - persian
+  - education
