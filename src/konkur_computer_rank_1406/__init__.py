@@ -24,7 +24,7 @@ from __future__ import annotations
 import math
 import sys
 
-__version__ = "1.7.0"
+__version__ = "1.7.1"
 WEIGHTS_1406 = {"language": 1, "math": 2, "specialty": 4}
 STUDY_BASE_WEIGHTS_1277 = {
     "data-structures-algorithms": 18,

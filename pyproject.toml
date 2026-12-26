@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "konkur-computer-rank-1406"
-version = "1.7.0"
+version = "1.7.1"
 description = "Official 1406 Iran Master's (Set 1277: 1-2-4) & PhD (Sets 2354/2358/2247: 1-5-5 without GMAT) weighted-average, 20% GPA offset, Taraz, selection simulator & study-planner helper by Konkur Computer (kunkurcomputer.ir)."
 readme = "README.md"
 license = { text = "MIT" }
@@ -36,7 +36,7 @@ Homepage = "https://kunkurcomputer.ir/"
 "685 Capacities Finder" = "https://kunkurcomputer.ir/programs"
 "120 English Vocab" = "https://kunkurcomputer.ir/english-vocab"
 "137 High-Frequency Topics" = "https://kunkurcomputer.ir/topics"
-"Iran CS Apply (1,136 Decisions)" = "https://kunkurcomputer.ir/apply"
+"Iran CS Apply 1136 Decisions" = "https://kunkurcomputer.ir/apply"
 "CS Students 360 Hub" = "https://kunkurcomputer.ir/students"
 "Michigan Tech PhD Seminar" = "https://kunkurcomputer.ir/evidence#bahmani-michigan-tech"
 "1406 Subjects & Weights" = "https://kunkurcomputer.ir/guides/master-computer-engineering-subjects-1406"
