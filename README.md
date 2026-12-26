@@ -4,7 +4,8 @@
 [![Study Planner 1406](https://img.shields.io/badge/Study%20Planner-1406%20Countdown-059669?style=flat-square)](https://kunkurcomputer.ir/study-planner)
 [![Percent & Pacing](https://img.shields.io/badge/Percent%20%26%20Pacing-1406%20Tool-0284c7?style=flat-square)](https://kunkurcomputer.ir/percent-calculator)
 [![PhD 1406 Hub](https://img.shields.io/badge/PhD%201406-1--5--5%20No%20GMAT-7c3aed?style=flat-square)](https://kunkurcomputer.ir/phd)
-[![Zenodo DOI](https://img.shields.io/badge/Zenodo%20DOI-25452041-1682d4?style=flat-square)](https://zenodo.org/records/25452041)
+[![Zenodo DOI v1.3.0](https://img.shields.io/badge/Zenodo%20DOI-25643550-1682d4?style=flat-square)](https://zenodo.org/records/25643550)
+[![Apply 1,136 Decisions](https://img.shields.io/badge/Iran%20CS%20Apply-1%2C136%20Decisions-0f766e?style=flat-square)](https://kunkurcomputer.ir/apply)
 
 پیاده‌سازی سبک و بدون وابستگی (JavaScript و Python) برای [**کنکور ارشد کامپیوتر ۱۴۰۶**](https://kunkurcomputer.ir/) و دکتری کامپیوتر ۱۴۰۶ — محاسبهٔ درصد نمرهٔ منفی، میانگین وزنی، زمان‌بندی جلسه و تقسیم ساعت مطالعهٔ هفتگی:
 - **کارشناسی ارشد مهندسی و علم کامپیوتر ۱۴۰۶ (کد ۱۲۷۷):** زبان `۱` · ریاضیات `۲` · تخصصی `۴`
@@ -27,6 +28,14 @@
 - **بانک ۱۲۰ واژهٔ پرتکرار زبان + فلش‌کارت رایگان:** [kunkurcomputer.ir/english-vocab](https://kunkurcomputer.ir/english-vocab)
 - **جدول بودجه‌بندی ۱۷ ساله (۱۳۸۹ تا ۱۴۰۵):** [kunkurcomputer.ir/budget](https://kunkurcomputer.ir/budget)
 - **بانک ۸٬۱۲۳ تست تشریحی فصل‌به‌فصل:** [kunkurcomputer.ir/questions/subjects](https://kunkurcomputer.ir/questions/subjects)
+- **نقشهٔ ۱۳۷ مبحث پرتکرار کنکور ارشد و دکتری ۱۴۰۶:** [kunkurcomputer.ir/topics](https://kunkurcomputer.ir/topics)
+- **جدول ۱۱ درس و ضرایب ۱-۲-۴ کنکور ارشد کامپیوتر ۱۴۰۶:** [kunkurcomputer.ir/guides/master-computer-engineering-subjects-1406](https://kunkurcomputer.ir/guides/master-computer-engineering-subjects-1406)
+- **منابع کنکور ارشد کامپیوتر ۱۴۰۶ (مرجع، جزوه و منابع رایگان):** [kunkurcomputer.ir/articles/master-computer-references-1406](https://kunkurcomputer.ir/articles/master-computer-references-1406)
+- **بانک آمار واقعی اپلای کامپیوتر (۱٬۱۳۶ تصمیم، ۱۷۲ پروفایل ناشناس و ۵۰ دانشگاه):** [kunkurcomputer.ir/apply](https://kunkurcomputer.ir/apply)
+- **همایش ویدیویی اپلای و نظر صوتی دانشجوی دکتری میشیگان‌تک (نمرهٔ A نظریهٔ زبان‌ها):** [kunkurcomputer.ir/evidence#bahmani-michigan-tech](https://kunkurcomputer.ir/evidence#bahmani-michigan-tech)
+- **مرجع جامع دانشجویان کامپیوتر (چارت درسی، ابزارها، مبدل GPA):** [kunkurcomputer.ir/students](https://kunkurcomputer.ir/students)
+- **محصولات آموزشی (اول کاملاً رایگان امتحان کن، بعد با حداقل هزینه تک‌درس بخر):** [kunkurcomputer.ir/products](https://kunkurcomputer.ir/products)
+- **دیتاست‌های باز CC BY 4.0:** [CERN Zenodo DOI `25643550`](https://zenodo.org/records/25643550) · [Hugging Face](https://huggingface.co/datasets/error1997/iran-cs-apply-1136-decisions) · [Kaggle](https://www.kaggle.com/datasets/muhammadrostami/iran-cs-apply-1136-decisions-and-137-konkur-topics) · [GitHub Apply Open Data](https://github.com/Mrostami97/iran-cs-apply-1136-open-data)
 - **راهنمای تخصصی مجموعهٔ ۱۲۷۷ ارشد کامپیوتر ۱۴۰۶:** [kunkurcomputer.ir/guides/master-computer-engineering-1406](https://kunkurcomputer.ir/guides/master-computer-engineering-1406)
 
 ## نصب و اجرای سریع

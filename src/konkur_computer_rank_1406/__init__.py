@@ -10,13 +10,21 @@ PhD 1406 hub (16 Bahman 1405, GMAT removed, 1-5-5 weights + 177 PDFs):
 https://kunkurcomputer.ir/phd
 17-year question budget heatmap:
 https://kunkurcomputer.ir/budget
+137 high-frequency 1406 syllabus topics (8,199 real questions):
+https://kunkurcomputer.ir/topics
+Iran CS/CE Apply decisions explorer (1,136 decisions, 50 universities, zero-PII):
+https://kunkurcomputer.ir/apply
+PhD Apply seminar & Michigan Tech student testimonial:
+https://kunkurcomputer.ir/evidence#bahmani-michigan-tech
+Free-First single-subject courses & full question bank:
+https://kunkurcomputer.ir/products
 """
 
 from __future__ import annotations
 import math
 import sys
 
-__version__ = "1.6.0"
+__version__ = "1.7.0"
 WEIGHTS_1406 = {"language": 1, "math": 2, "specialty": 4}
 STUDY_BASE_WEIGHTS_1277 = {
     "data-structures-algorithms": 18,

@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "konkur-computer-rank-1406"
-version = "1.6.0"
+version = "1.7.0"
 description = "Official 1406 Iran Master's (Set 1277: 1-2-4) & PhD (Sets 2354/2358/2247: 1-5-5 without GMAT) weighted-average, 20% GPA offset, Taraz, selection simulator & study-planner helper by Konkur Computer (kunkurcomputer.ir)."
 readme = "README.md"
 license = { text = "MIT" }
@@ -35,9 +35,18 @@ Homepage = "https://kunkurcomputer.ir/"
 "PhD 45-Day Sprint" = "https://kunkurcomputer.ir/guides/phd-computer-last-45-days-sprint-bahman-1405"
 "685 Capacities Finder" = "https://kunkurcomputer.ir/programs"
 "120 English Vocab" = "https://kunkurcomputer.ir/english-vocab"
+"137 High-Frequency Topics" = "https://kunkurcomputer.ir/topics"
+"Iran CS Apply (1,136 Decisions)" = "https://kunkurcomputer.ir/apply"
+"CS Students 360 Hub" = "https://kunkurcomputer.ir/students"
+"Michigan Tech PhD Seminar" = "https://kunkurcomputer.ir/evidence#bahmani-michigan-tech"
+"1406 Subjects & Weights" = "https://kunkurcomputer.ir/guides/master-computer-engineering-subjects-1406"
+"1406 References Matrix" = "https://kunkurcomputer.ir/articles/master-computer-references-1406"
+"Free-First Products" = "https://kunkurcomputer.ir/products"
 Dataset = "https://kunkurcomputer.ir/budget"
 Documentation = "https://kunkurcomputer.ir/guides/master-computer-engineering-1406"
-"Zenodo DOI" = "https://zenodo.org/records/25452041"
+"Zenodo DOI v1.3.0" = "https://zenodo.org/records/25643550"
+"Hugging Face Dataset" = "https://huggingface.co/datasets/error1997/iran-cs-apply-1136-decisions"
+"Kaggle Dataset" = "https://www.kaggle.com/datasets/muhammadrostami/iran-cs-apply-1136-decisions-and-137-konkur-topics"
 Repository = "https://github.com/Mrostami97/konkur-computer-rank-1406"
 
 [project.scripts]
